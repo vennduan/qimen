@@ -351,7 +351,9 @@ export function getZhiShiPosition(zhiShiDoor, eightDoors) {
 const SIMPLIFIED_TO_TRADITIONAL = {
     '谷雨': '穀雨',
     '惊蛰': '驚蟄',
-    '处暑': '處暑'
+    '处暑': '處暑',
+    '小满': '小滿',
+    '芒种': '芒種'
 };
 
 /**
